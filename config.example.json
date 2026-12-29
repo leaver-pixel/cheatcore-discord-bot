@@ -1,0 +1,15 @@
+{
+  "token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "guild_id": 0,
+  "discord_seconds": 21600,
+  "discord_reward": 100,
+  "vip_price": 5000,
+  "premium_price": 100000,
+  "vip_role": "VIP",
+  "premium_role": "PREMIUM",
+  "member_role": "Member",
+  "bot_role": "Bots",
+  "welcome_channel": "الترحيب",
+  "apply_channel": "تقديم-اداري",
+  "logs_channel": "bot-logs"
+}
